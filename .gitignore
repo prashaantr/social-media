@@ -20,6 +20,7 @@ inbox/
 trends.md
 people.md
 weeks.md
+posts.md
 direction.md
 Home.md
 drafts/
@@ -32,3 +33,12 @@ private/
 raw/
 edit/
 final/
+
+# Everything new under research/, at any depth, is private by default. Only the
+# README and the two blank templates are allowed. These rules can't hide a file
+# Git already tracks, and git add -f overrides them.
+research/**
+!research/**/
+!research/README.md
+!research/topics/_template.md
+!research/weekly/_template.md
