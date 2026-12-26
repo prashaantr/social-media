@@ -1,0 +1,34 @@
+# This repository is public. These rules are a safety net, not a guarantee:
+# always read what's staged before committing.
+
+# Ignore everything except Markdown notes, so new media, exports, project
+# files and secrets stay out by default. To publish another kind of file
+# after reviewing it, add it by name: git add -f path/to/file
+*
+!*/
+!.gitignore
+!LICENSE
+!*.md
+
+# Local app settings and trash, at any depth (Obsidian, Claude and others)
+.*/
+CLAUDE.local.md
+
+# Private notes, at any depth, belong in ../social-media-private
+inbox.md
+inbox/
+trends.md
+people.md
+weeks.md
+direction.md
+Home.md
+drafts/
+archive/
+private/
+*.private.md
+*.draft.md
+
+# Working media folders belong in ../social-media-media
+raw/
+edit/
+final/
